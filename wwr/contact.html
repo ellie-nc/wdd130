@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Rapids Trees</title>
+    <meta name="description" content="Get in touch with Rapids Trees for white water rafting questions, trip reservations, and website suggestions.">
+    <meta name="author" content="Eliana Cabral">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/z-rapids-trees.jpg" alt="Rapids Trees Rafting Logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="company-info">
+            <h1>Rapids Trees</h1>
+            <p>123 Main River Street, Kolob, California</p>
+            <p>+1 999 999 9999</p>
+            <p>info@rapidstrees.com</p>
+        </section>
+
+        <div class="contact-grid">
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/embed?..." width="500" height="350" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="user-name">Name</label>
+                    <input type="text" id="user-name" name="user_name" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="user-email">Email</label>
+                    <input type="email" id="user-email" name="user_email" placeholder="Placeholder" required>
+                </div>
+
+                <fieldset class="purpose-group">
+                    <legend>Message Purpose</legend>
+
+                    <label>
+                        <input type="radio" name="message_purpose" value="general_inquiry" required>
+                        General Inquiry
+                    </label>
+
+                    <label>
+                        <input type="radio" name="message_purpose" value="reservation_question">
+                        Reservation Question
+                    </label>
+
+                    <label>
+                        <input type="radio" name="message_purpose" value="website_suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <div class="form-column">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <label class="newsletter-row">
+                    <input type="checkbox" name="newsletter" value="yes">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit" class="submit-btn">Get in Touch!</button>
+            </form>
+        </div>
+
+        <section class="team-section">
+            <h2>We Are Here to Serve You</h2>
+            <div class="team-grid">
+                <figure>
+                    <img src="images/employee1.avif" alt="Alex Rivera, Lead River Guide">
+                    <figcaption>Alex Rivera, Lead River Guide</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee2.avif" alt="Maya Lin, Reservations Coordinator">
+                    <figcaption>Maya Lin, Reservations Coordinator</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee3.avif" alt="Lucas Gomez, Safety & Equipment Manager">
+                    <figcaption>Lucas Gomez, Safety & Equipment Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Rapids Trees, Eliana Cabral</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com"><img src="images/facebook.jpg" alt="Facebook"></a>
+            <a href="https://linkedin.com"><img src="images/linkdin.jpeg" alt="Linkedin"></a>
+            <a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>

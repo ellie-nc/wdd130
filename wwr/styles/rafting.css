@@ -34,6 +34,17 @@ header {
     color: var(--accent2-color);
 }
 
+header nav {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+header nav a {
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+}
+
 header img {
     width: 80px;
     height: auto;
@@ -167,5 +178,99 @@ footer {
 .socialmedia img {
     width: 32px;
     height: 32px;
+    display: block;
+}
+
+.company-info {
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    max-width: 960px;
+    margin: 0 auto 1.5rem;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 310px;
+    display: block;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    text-align: left;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.form-row label {
+    min-width: 115px;
+    text-align: left;
+}
+
+.form-row input,
+.form-column textarea {
+    flex: 1;
+    padding: 0.45rem;
+    border: 1px solid #555;
+}
+
+.form-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.purpose-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.6rem 0.8rem;
+}
+
+.newsletter-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.submit-btn {
+    padding: 0.7rem 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.team-section {
+    text-align: center;
+    max-width: 960px;
+    margin: 0 auto 2rem;
+    padding: 1rem;
+    border: 1px solid var(--accent1-color);
+    background-color: var(--accent2-color);
+
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.team-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
     display: block;
 }

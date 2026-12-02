@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML &amp; CSS Quiz</title>
+    <link rel="stylesheet" href="styles/quiz.css">
+</head>
+
+<body>
+    <header>
+        <h1>HTML and CSS Quiz</h1>
+    </header>
+
+    <main>
+        <form>
+            <div class="quiz-item">
+                <label for="q1">1. Which attribute on a <code>&lt;label&gt;</code> element matches an input's <code>id</code>?</label>
+                <input type="text" id="q1" name="q1" required>
+            </div>
+
+            <div class="quiz-item">
+                <label for="q2">2. What does the <code>padding</code> property do in CSS?</label>
+                <textarea id="q2" name="q2" rows="4" required></textarea>
+            </div>
+
+            <div class="quiz-item">
+                <label for="q3">3. Which CSS display value creates a grid layout?</label>
+                <select id="q3" name="q3" required>
+                    <option value="" selected disabled>Choose One ...</option>
+                    <option value="grid">grid</option>
+                    <option value="block">block</option>
+                    <option value="inline">inline</option>
+                </select>
+            </div>
+
+            <div class="quiz-item">
+                <label for="q4">4. How many heading levels (<code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>) does HTML have?</label>
+                <input type="number" id="q4" name="q4" required>
+            </div>
+
+            <button type="submit">Submit Quiz</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HTML &amp; CSS Quiz</p>
+    </footer>
+</body>
+
+</html>
